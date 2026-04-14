@@ -1,0 +1,189 @@
+{
+  "symptom_condition_map": [
+    {
+      "symptoms": ["chest pain", "chest tightness", "chest discomfort", "angina", "chest pain while walking", "heart pain", "left chest pain"],
+      "condition": "Coronary Artery Disease",
+      "icd_code": "I25.1",
+      "severity": "high",
+      "specialty": "cardiology",
+      "procedures": ["angioplasty", "bypass_surgery", "echocardiography"],
+      "primary_procedure": "angioplasty",
+      "confidence_base": 0.75,
+      "description": "Narrowing of coronary arteries reducing blood supply to the heart muscle"
+    },
+    {
+      "symptoms": ["knee pain", "knee swelling", "difficulty walking", "knee stiffness", "joint pain knee", "knee replacement", "arthritis knee"],
+      "condition": "Osteoarthritis of Knee",
+      "icd_code": "M17.1",
+      "severity": "medium",
+      "specialty": "orthopedics",
+      "procedures": ["knee_replacement"],
+      "primary_procedure": "knee_replacement",
+      "confidence_base": 0.80,
+      "description": "Degenerative joint disease causing knee cartilage wear and pain"
+    },
+    {
+      "symptoms": ["hip pain", "groin pain", "hip stiffness", "difficulty standing", "hip replacement", "hip arthritis"],
+      "condition": "Osteoarthritis of Hip",
+      "icd_code": "M16.1",
+      "severity": "medium",
+      "specialty": "orthopedics",
+      "procedures": ["hip_replacement"],
+      "primary_procedure": "hip_replacement",
+      "confidence_base": 0.78,
+      "description": "Degenerative disease of the hip joint requiring possible replacement"
+    },
+    {
+      "symptoms": ["abdominal pain right", "appendix pain", "nausea vomiting fever", "lower right abdomen pain", "appendicitis"],
+      "condition": "Acute Appendicitis",
+      "icd_code": "K35.8",
+      "severity": "high",
+      "specialty": "general_surgery",
+      "procedures": ["appendectomy"],
+      "primary_procedure": "appendectomy",
+      "confidence_base": 0.72,
+      "description": "Inflammation of the appendix requiring urgent surgical removal"
+    },
+    {
+      "symptoms": ["hernia", "bulge in groin", "inguinal hernia", "abdominal bulge", "groin lump"],
+      "condition": "Inguinal Hernia",
+      "icd_code": "K40.9",
+      "severity": "medium",
+      "specialty": "general_surgery",
+      "procedures": ["hernia_repair"],
+      "primary_procedure": "hernia_repair",
+      "confidence_base": 0.82,
+      "description": "Protrusion of tissue through a weak spot in the abdominal wall"
+    },
+    {
+      "symptoms": ["blurry vision", "cloudy vision", "cataract", "difficulty seeing", "dim vision", "eye problem"],
+      "condition": "Cataract",
+      "icd_code": "H26.9",
+      "severity": "low",
+      "specialty": "ophthalmology",
+      "procedures": ["cataract_surgery"],
+      "primary_procedure": "cataract_surgery",
+      "confidence_base": 0.85,
+      "description": "Clouding of the natural lens of the eye causing vision impairment"
+    },
+    {
+      "symptoms": ["back pain", "spine pain", "sciatica", "leg numbness", "disc problem", "spinal stenosis", "herniated disc"],
+      "condition": "Lumbar Disc Herniation",
+      "icd_code": "M51.1",
+      "severity": "medium",
+      "specialty": "orthopedics",
+      "procedures": ["spinal_fusion"],
+      "primary_procedure": "spinal_fusion",
+      "confidence_base": 0.68,
+      "description": "Displacement of spinal disc material causing nerve compression and pain"
+    },
+    {
+      "symptoms": ["kidney stone", "flank pain", "blood in urine", "renal colic", "severe side pain", "kidney pain"],
+      "condition": "Nephrolithiasis (Kidney Stones)",
+      "icd_code": "N20.0",
+      "severity": "medium",
+      "specialty": "urology",
+      "procedures": ["kidney_stone_removal"],
+      "primary_procedure": "kidney_stone_removal",
+      "confidence_base": 0.80,
+      "description": "Formation of mineral deposits in the kidneys causing severe pain"
+    },
+    {
+      "symptoms": ["gallstone", "upper right pain", "gallbladder pain", "pain after eating fatty food", "biliary colic"],
+      "condition": "Cholelithiasis (Gallstones)",
+      "icd_code": "K80.2",
+      "severity": "medium",
+      "specialty": "gastroenterology",
+      "procedures": ["gallbladder_removal"],
+      "primary_procedure": "gallbladder_removal",
+      "confidence_base": 0.78,
+      "description": "Hardened deposits in the gallbladder causing pain and digestive issues"
+    },
+    {
+      "symptoms": ["cancer", "tumor", "lump", "weight loss unexplained", "malignancy", "oncology"],
+      "condition": "Malignant Neoplasm",
+      "icd_code": "C80.1",
+      "severity": "high",
+      "specialty": "oncology",
+      "procedures": ["chemotherapy_cycle", "ct_scan", "mri_scan"],
+      "primary_procedure": "chemotherapy_cycle",
+      "confidence_base": 0.55,
+      "description": "Abnormal cell growth requiring oncological evaluation and treatment"
+    },
+    {
+      "symptoms": ["kidney failure", "dialysis", "high creatinine", "swollen legs", "decreased urine", "renal failure"],
+      "condition": "Chronic Kidney Disease",
+      "icd_code": "N18.9",
+      "severity": "high",
+      "specialty": "nephrology",
+      "procedures": ["dialysis_session"],
+      "primary_procedure": "dialysis_session",
+      "confidence_base": 0.75,
+      "description": "Progressive loss of kidney function requiring dialysis or transplant"
+    },
+    {
+      "symptoms": ["heart attack", "myocardial infarction", "severe chest pain", "crushing chest pain", "shortness of breath chest pain"],
+      "condition": "Acute Myocardial Infarction",
+      "icd_code": "I21.9",
+      "severity": "critical",
+      "specialty": "cardiology",
+      "procedures": ["angioplasty", "bypass_surgery", "echocardiography"],
+      "primary_procedure": "angioplasty",
+      "confidence_base": 0.70,
+      "description": "Complete blockage of coronary artery causing heart muscle damage - EMERGENCY"
+    },
+    {
+      "symptoms": ["headache", "migraine", "severe headache", "head pain", "throbbing headache"],
+      "condition": "Migraine / Tension Headache",
+      "icd_code": "G43.9",
+      "severity": "low",
+      "specialty": "neurology",
+      "procedures": ["mri_scan", "ct_scan"],
+      "primary_procedure": "mri_scan",
+      "confidence_base": 0.60,
+      "description": "Recurring headache disorder requiring neurological evaluation"
+    },
+    {
+      "symptoms": ["breathing difficulty", "shortness of breath", "breathlessness", "asthma", "wheezing", "cough chronic"],
+      "condition": "Chronic Obstructive Pulmonary Disease",
+      "icd_code": "J44.1",
+      "severity": "medium",
+      "specialty": "pulmonology",
+      "procedures": ["ct_scan"],
+      "primary_procedure": "ct_scan",
+      "confidence_base": 0.65,
+      "description": "Chronic inflammatory lung disease causing obstructed airflow"
+    },
+    {
+      "symptoms": ["stomach pain", "acidity", "ulcer", "gastric pain", "burning stomach", "indigestion"],
+      "condition": "Peptic Ulcer Disease",
+      "icd_code": "K27.9",
+      "severity": "low",
+      "specialty": "gastroenterology",
+      "procedures": ["ct_scan"],
+      "primary_procedure": "ct_scan",
+      "confidence_base": 0.62,
+      "description": "Sores in the lining of the stomach or upper intestine"
+    }
+  ],
+  "city_tiers": {
+    "tier_1": ["Delhi", "Mumbai", "Bangalore", "Chennai", "Hyderabad", "Kolkata", "Pune", "Ahmedabad", "Jaipur", "Chandigarh", "Gurugram"],
+    "tier_2": ["Nagpur", "Lucknow", "Kochi", "Vellore", "Ludhiana", "Coimbatore", "Indore", "Bhopal", "Visakhapatnam", "Patna", "Surat"],
+    "tier_3": ["Ranchi", "Guwahati", "Allahabad", "Varanasi", "Agra", "Mysore", "Nashik", "Aurangabad", "Belgaum"]
+  },
+  "comorbidity_modifiers": {
+    "diabetes": {"cost_multiplier": 1.15, "risk_text": "Diabetes may slow healing and increase infection risk"},
+    "hypertension": {"cost_multiplier": 1.10, "risk_text": "High blood pressure requires careful anesthetic management"},
+    "heart_disease": {"cost_multiplier": 1.20, "risk_text": "Pre-existing cardiac conditions increase surgical complexity"},
+    "obesity": {"cost_multiplier": 1.12, "risk_text": "Obesity may complicate anesthesia and surgical access"},
+    "asthma": {"cost_multiplier": 1.08, "risk_text": "Respiratory conditions require additional airway management"},
+    "kidney_disease": {"cost_multiplier": 1.18, "risk_text": "Renal impairment affects drug dosing and recovery"}
+  },
+  "age_modifiers": {
+    "0-18": {"cost_multiplier": 1.05, "label": "Pediatric"},
+    "19-40": {"cost_multiplier": 1.00, "label": "Young Adult"},
+    "41-60": {"cost_multiplier": 1.08, "label": "Middle Age"},
+    "61-75": {"cost_multiplier": 1.15, "label": "Senior"},
+    "76+": {"cost_multiplier": 1.25, "label": "Elderly"}
+  }
+}
